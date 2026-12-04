@@ -32,3 +32,7 @@ Busco estágio em tecnologia, unindo engenharia de dados, integração de LLMs e
 * Linux Fundamentos (FIAP, 40h)
 * Soluções de IA no GitHub (Fundação Bradesco, 15h)
 * Python e SQL Server (Eduliv, 7h e 13h)
+
+## Contatos
+E-mail: thomasjef.2004@gmail.com
+LinkedIn: https://www.linkedin.com/in/thomasjef
